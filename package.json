@@ -1,0 +1,18 @@
+{
+  "name": "jobtrack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "build": "npm run build --workspace client",
+    "test": "npm test --workspace server"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
