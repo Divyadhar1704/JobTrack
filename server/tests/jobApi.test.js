@@ -188,6 +188,16 @@ describe("JobTrack API", () => {
           byStatus: { Applied: 1, Interview: 1, Offer: 1, Rejected: 0, Withdrawn: 0 },
         });
       });
+
+    await request(app)
+      .get("/api/jobs")
+      .expect(200)
+      .expect(({ body }) => {
+        expect(body.jobs).toHaveLength(3);
+        expect(body.jobs.map((job) => job.company)).toEqual(
+          expect.arrayContaining(["One", "Two", "Three"]),
+        );
+      });
   });
 
   test("rejects invalid fields, values, IDs, and empty updates", async () => {
