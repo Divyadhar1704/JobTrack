@@ -1,8 +1,13 @@
 # JobTrack — MERN Job Application Tracker
 
-> **Live demo:** [Open JobTrack](https://jobtrack-frontend-chmv.onrender.com)
-> **GitHub:** [Divyadhar1704/JobTrack](https://github.com/Divyadhar1704/JobTrack)
-> **API:** [JobTrack API](https://jobtrack-api-wj6i.onrender.com)
+## 🚀 Live Application
+
+**[▶ OPEN JOBTRACK LIVE](https://jobtrack-frontend-chmv.onrender.com)**
+
+- **Source code:** [GitHub repository](https://github.com/Divyadhar1704/JobTrack)
+- **Backend API:** [JobTrack API](https://jobtrack-api-wj6i.onrender.com)
+
+---
 
 JobTrack is a web app for organizing job applications, tracking their progress,
 and keeping interview details and notes together. It was built for the Frigga
