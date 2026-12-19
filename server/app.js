@@ -6,9 +6,21 @@ const createJobRouter = require("./routes/jobRoutes");
 
 function createApp({ JobModel } = {}) {
   const app = express();
-  const clientUrl = process.env.CLIENT_URL || "http://localhost:5173";
+  const allowedOrigins = new Set(
+    [
+      "https://jobtrack-frontend-chmv.onrender.com",
+      "http://localhost:5173",
+      process.env.CLIENT_URL,
+    ].filter(Boolean),
+  );
 
-  app.use(cors({ origin: clientUrl }));
+  app.use(
+    cors({
+      origin(origin, callback) {
+        callback(null, !origin || allowedOrigins.has(origin));
+      },
+    }),
+  );
   app.use(express.json({ limit: "1mb" }));
 
   app.get("/api/health", (req, res) => {

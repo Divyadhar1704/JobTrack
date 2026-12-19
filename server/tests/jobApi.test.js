@@ -83,6 +83,26 @@ beforeEach(() => {
 });
 
 describe("JobTrack API", () => {
+  test.each([
+    "https://jobtrack-frontend-chmv.onrender.com",
+    "http://localhost:5173",
+  ])("allows the configured frontend origin %s", async (origin) => {
+    await request(app)
+      .get("/api/health")
+      .set("Origin", origin)
+      .expect(200)
+      .expect("Access-Control-Allow-Origin", origin);
+  });
+
+  test("does not allow arbitrary origins", async () => {
+    const response = await request(app)
+      .get("/api/health")
+      .set("Origin", "https://untrusted.example")
+      .expect(200);
+
+    expect(response.headers["access-control-allow-origin"]).toBeUndefined();
+  });
+
   test("reports service health", async () => {
     await request(app)
       .get("/api/health")
