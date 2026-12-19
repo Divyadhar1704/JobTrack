@@ -1,11 +1,22 @@
 # JobTrack — MERN Job Application Tracker
 
-## 🚀 Live Application
+## 🚀 Live Demo
 
-**[▶ OPEN JOBTRACK LIVE](https://jobtrack-frontend-chmv.onrender.com)**
+**🚀 [OPEN JOBTRACK LIVE](https://jobtrack-frontend-chmv.onrender.com)**
 
 - **Source code:** [GitHub repository](https://github.com/Divyadhar1704/JobTrack)
 - **Backend API:** [JobTrack API](https://jobtrack-api-wj6i.onrender.com)
+
+## 📸 Application Screenshots
+
+### Dashboard
+![JobTrack Dashboard](docs/screenshots/dashboard.png)
+
+### Applications
+![JobTrack Applications](docs/screenshots/applications.png)
+
+### Add Application Form
+![Add Application Form](docs/screenshots/add-application.png)
 
 ---
 
@@ -59,8 +70,8 @@ This repository is an npm-workspaces application with two packages:
 - `server/` starts an Express API after connecting to MongoDB. The app mounts
   the job router at `/api/jobs`; route handlers validate requests and use the
   Mongoose `Job` model for persistence. The health endpoint is `/api/health`.
-- `docs/` contains the API reference, development activity log, and instructions
-  for adding real screenshots.
+- `docs/` contains the API reference, development activity log, and
+  application screenshots.
 
 See [API documentation](docs/api.md) for request and response details.
 
@@ -157,10 +168,10 @@ payloads, and response/error shapes.
 The live frontend is [jobtrack-frontend-chmv.onrender.com](https://jobtrack-frontend-chmv.onrender.com);
 the deployed API is [jobtrack-api-wj6i.onrender.com](https://jobtrack-api-wj6i.onrender.com).
 
-**Screenshots are not included yet.** The
-[screenshot guide](docs/screenshots/README.md) lists the real UI captures to add:
-the dashboard, applications list, and add/edit form. Capture them from the
-running application; no placeholder images are presented as actual screenshots.
+Screenshots of the deployed application (dashboard, applications list, and
+add application form) are shown at the
+[top of this README](#-application-screenshots) and stored in
+[docs/screenshots](docs/screenshots/).
 
 ## Code0 AI development experience
 
@@ -222,7 +233,6 @@ workflows or production database writes.
 - No pagination or bulk import/export
 - Automated API tests do not run against MongoDB; database persistence needs
   verification with a reachable MongoDB instance
-- No screenshots are currently committed
 - Hosting provider settings and live service behavior can change independently
   of this source checkout
 
@@ -232,5 +242,5 @@ workflows or production database writes.
 - Add pagination and larger-list performance improvements
 - Add integration tests against a temporary MongoDB instance where the test
   environment permits it
-- Capture and maintain screenshots or a short product demo
+- Keep screenshots current and add a short product demo
 - Add CI checks for tests, production build, and dependency updates

@@ -1,10 +1,9 @@
-# Screenshots and demo
+# Screenshots
 
-Add current screenshots after launching the application:
+Captured from the deployed application on 2026-12-19:
 
 - `dashboard.png` — dashboard totals and recent applications
 - `applications.png` — searchable, filterable application list
-- `application-form.png` — add or edit application dialog
+- `add-application.png` — add application dialog
 
-No screenshots are included yet; capture the running UI before publishing a
-demo or release.
+Recapture these after significant UI changes.
